@@ -1,0 +1,5 @@
+git:latest
+workflow-aggregator:latest
+blueocean:latest
+pipeline-aws:latest
+docker-workflow:latest
